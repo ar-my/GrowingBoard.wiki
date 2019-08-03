@@ -23,12 +23,18 @@ request body
 ```
 
 ### PUT
-`/board/notice/{notice_id}`
+`/board/notice`
 
-request param
+request body
 ```
- notice_id : long
+ {
+     "id" : "long",
+     "title" : "string",
+     "content" : "string",
+     "userId": "string"
+ }
 ```
+
 
 ### DELETE 
 `/board/notice/{notice_id}`
